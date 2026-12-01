@@ -1,0 +1,14 @@
+{
+  "name": "pa-analyzer",
+  "version": "1.0.0",
+  "description": "PA Analyzer - análise de Price Action M5 por imagem com IA multimodal",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node --test test/" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.60.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}
